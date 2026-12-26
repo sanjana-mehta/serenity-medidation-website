@@ -1,5 +1,8 @@
-node_modules/
-dist/
-.env*
-!.env.example
-test-results/
+# Supabase
+.branches
+.temp
+
+# dotenvx
+.env.keys
+.env.local
+.env.*.local
