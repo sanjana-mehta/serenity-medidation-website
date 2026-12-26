@@ -1,0 +1,31 @@
+{
+  "name": "serenity",
+  "version": "1.0.0",
+  "description": "Serenity Meditation & Wellness Centre",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "node server/start.mjs",
+    "seed": "node scripts/seed.mjs",
+    "test:flow": "node scripts/verify-flow.mjs",
+    "test:access": "node scripts/verify-access.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource/lora": "^6.0.0",
+    "@supabase/supabase-js": "^2.121.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  },
+  "private": true
+}
